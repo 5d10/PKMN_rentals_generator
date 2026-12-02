@@ -127,7 +127,6 @@ void erase_all_from(nlohmann::json& list, std::set<std::string> set)
 	}
 }
 
-/*I'd like for it to be able to be given a specific species and only generate that one*/
 int main(int argc, char** argv)
 {
 	std::string item;

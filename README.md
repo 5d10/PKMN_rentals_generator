@@ -26,6 +26,9 @@ These are features that I'd like to add:
 Note that I do no currently plan to develop this tool further.
 
 # Building and usage
+
+Note: Windows users may need to do this through Cygwin.
+
 You may need to install nlohmann::json as it dependes on it. Just use `make` on the root. The executable should also appear there.
 
 Its only argument is the path to the desired databse as a JSON, with the format described below (or just grab one from the smogon link).
@@ -35,7 +38,6 @@ The output file will appea in "./output".
 I have not bothered to do any input checking since this tool is for personal use, if you feed it a	malformed input it will probably break.
 
 Link to one of the databases: https://www.smogon.com/articles/randbats-guide-gen8. You may edit the link for other formats. I'm not affiliated with Smogon.
-
 
 ## Expected JSON input
 ```
